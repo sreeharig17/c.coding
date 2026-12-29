@@ -1,17 +1,17 @@
 #include <stdio.h>
 
 int main() {
-    int a, b, c;
+    int num1,num2,num3;
 
     printf("Enter three numbers: ");
-    scanf("%d %d %d", &a, &b, &c);
+    scanf("%d %d %d", &num1, &num2, &num3);
 
-    if (a >= b && a >= c)
-        printf("%d is the largest", a);
-    else if (b >= a && b >= c)
-        printf("%d is the largest", b);
+    if (num1 >= num2 && num1 >= num3)
+        printf("%d is the largest", num1);
+    else if (num2 >= num1 && num2 >= num3)
+        printf("%d is the largest", num2);
     else
-        printf("%d is the largest", c);
+        printf("%d is the largest", num3);
 
     return 0;
 }
